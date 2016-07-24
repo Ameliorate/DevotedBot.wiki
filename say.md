@@ -14,16 +14,22 @@ There can only ever be one long flag in a given argument, and if a long flag nee
 
 Says things in the given channel.
 
-`say --channel Memes here come dat boi` or `say-cMemes here come dat boi`
+`say --channel Memes here come dat boi` 
+
+`say-cMemes here come dat boi`
 
 ## --sign, -s
 
 Sign the message with your IGN.
 
-`say --sign Test.` or `say -s Test.`
+`say --sign Test.`
+
+ `say -s Test.`
 
 ## --interactive, -i
 
 Use the command interactively, putting you in a mode where all text messaged to DevotedBot will be said in chat.
 
-`say --interactive` or `say -i`
+`say --interactive` 
+
+`say -i`
