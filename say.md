@@ -33,3 +33,11 @@ Use the command interactively, putting you in a mode where all text messaged to 
 `say --interactive` 
 
 `say -i`
+
+## --name, -n
+
+Fake signatures of people. If this flag is present, -s is assumed.
+
+`say --name Bonkill I'll do it later.`
+
+`say -nBonkill I actually spend the server money on alcohol mostly.`
